@@ -1,1 +1,1 @@
-mailto://oracle128g@gmail.com
+mailto:oracle128g@gmail.com
